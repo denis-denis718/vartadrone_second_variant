@@ -70,9 +70,11 @@ function Partners() {
             {partners.map((partner) => (
               <motion.div key={partner.id} variants={staggerItem}>
                 <div className="glass flex h-32 items-center justify-center rounded-xl p-6 transition-all duration-300 hover:border-primary-500/30">
-                  <span className="text-center text-lg font-bold text-neutral-400">
-                    {partner.name}
-                  </span>
+                  <img
+                    src={partner.logo}
+                    alt={partner.name}
+                    className="h-12 w-auto max-w-full object-contain"
+                  />
                 </div>
               </motion.div>
             ))}

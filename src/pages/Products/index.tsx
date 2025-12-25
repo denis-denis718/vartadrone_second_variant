@@ -48,13 +48,13 @@ function Products() {
               <motion.div key={product.id} variants={staggerItem}>
                 <Link to={`/products/${product.slug}`} className="group block">
                   <article className="glass h-full rounded-2xl p-6 transition-all duration-300 hover:border-primary-500/30 hover:shadow-glow-sm">
-                    {/* Product image placeholder */}
+                    {/* Product image */}
                     <div className="relative mb-6 aspect-[4/3] overflow-hidden rounded-xl bg-neutral-800">
-                      <div className="absolute inset-0 flex items-center justify-center">
-                        <span className="text-8xl font-bold text-neutral-700">
-                          {product.name[0]}
-                        </span>
-                      </div>
+                      <img
+                        src={product.image}
+                        alt={product.name}
+                        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      />
                       <span className="absolute left-3 top-3 rounded-full bg-primary-500/90 px-3 py-1 text-xs font-medium text-white">
                         {product.category.toUpperCase()}
                       </span>

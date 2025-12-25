@@ -12,8 +12,13 @@ import { fadeInUp, staggerContainer, staggerItem } from '@/utils/animations'
 export function HeroSection() {
   return (
     <section className="relative flex min-h-screen items-center justify-center overflow-hidden bg-neutral-950">
-      {/* Background gradient */}
-      <div className="absolute inset-0 bg-gradient-to-br from-neutral-950 via-neutral-900 to-neutral-950" />
+      {/* Background image */}
+      <div
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: 'url(/images/hero-bg.jpg)' }}
+      />
+      {/* Dark overlay for text readability */}
+      <div className="absolute inset-0 bg-neutral-950/70" />
 
       {/* Decorative elements */}
       <div className="absolute left-1/2 top-1/2 h-[600px] w-[600px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary-500/5 blur-3xl" />

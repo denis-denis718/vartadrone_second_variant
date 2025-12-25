@@ -49,14 +49,13 @@ export function Header() {
             to="/"
             className="flex items-center gap-2 text-xl font-bold text-white transition-opacity hover:opacity-80"
           >
-            <motion.div
-              className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary-500"
+            <motion.img
+              src="/images/logo.webp"
+              alt="Vartadrone"
+              className="h-10 w-auto"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-            >
-              <span className="text-lg font-bold">V</span>
-            </motion.div>
-            <span className="hidden font-display sm:inline">Vartadrone</span>
+            />
           </Link>
 
           {/* Desktop Navigation */}

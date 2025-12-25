@@ -8,7 +8,7 @@ export const products: Product[] = [
     tagline: 'Combat-Proven FPV Drone',
     description: 'The Kozak is our flagship FPV drone, designed for precision strikes and reconnaissance missions. Battle-tested by Ukrainian forces, it combines reliability with cutting-edge technology.',
     category: 'fpv',
-    image: '/images/products/kozak.jpg',
+    image: '/images/products/kozak.webp',
     modelPath: '/models/kozak-drone.glb',
     specs: {
       flightTime: '25 min',
@@ -39,7 +39,7 @@ export const products: Product[] = [
     tagline: 'Long-Range Reconnaissance',
     description: 'The Sich is engineered for extended reconnaissance missions. With superior flight time and range, it provides real-time intelligence from deep behind enemy lines.',
     category: 'reconnaissance',
-    image: '/images/products/sich.jpg',
+    image: '/images/products/sich.webp',
     modelPath: '/models/sich-drone.glb',
     specs: {
       flightTime: '45 min',
@@ -70,7 +70,7 @@ export const products: Product[] = [
     tagline: 'Heavy Payload Carrier',
     description: 'The Bulava is our heavy-lift platform, capable of carrying significant payloads for diverse mission requirements. Built for reliability in demanding conditions.',
     category: 'payload',
-    image: '/images/products/bulava.jpg',
+    image: '/images/products/bulava.webp',
     modelPath: '/models/bulava-drone.glb',
     specs: {
       flightTime: '20 min',

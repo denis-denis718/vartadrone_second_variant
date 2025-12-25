@@ -54,11 +54,11 @@ function ProductDetail() {
             animate={{ opacity: 1, x: 0 }}
             className="glass aspect-square overflow-hidden rounded-3xl"
           >
-            <div className="flex h-full items-center justify-center bg-neutral-800">
-              <span className="text-[200px] font-bold text-neutral-700">
-                {product.name[0]}
-              </span>
-            </div>
+            <img
+              src={product.image}
+              alt={product.name}
+              className="h-full w-full object-cover"
+            />
           </motion.div>
 
           {/* Product info */}

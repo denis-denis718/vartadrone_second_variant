@@ -54,13 +54,13 @@ export function ProductsPreview() {
                   className="group block h-full"
                 >
                   <article className="glass h-full rounded-2xl p-6 transition-all duration-300 group-hover:border-primary-500/30 group-hover:shadow-glow-sm">
-                    {/* Product image placeholder */}
+                    {/* Product image */}
                     <div className="relative mb-6 aspect-[4/3] overflow-hidden rounded-xl bg-neutral-800">
-                      <div className="absolute inset-0 flex items-center justify-center">
-                        <span className="text-6xl font-bold text-neutral-700">
-                          {product.name[0]}
-                        </span>
-                      </div>
+                      <img
+                        src={product.image}
+                        alt={product.name}
+                        className="h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
+                      />
                       {/* Category badge */}
                       <span className="absolute left-3 top-3 rounded-full bg-primary-500/90 px-3 py-1 text-xs font-medium text-white">
                         {product.category.toUpperCase()}

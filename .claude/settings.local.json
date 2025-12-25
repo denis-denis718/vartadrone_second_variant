@@ -14,7 +14,17 @@
       "mcp__playwright__browser_navigate",
       "mcp__playwright__browser_take_screenshot",
       "mcp__playwright__browser_resize",
-      "mcp__playwright__browser_click"
+      "mcp__playwright__browser_click",
+      "WebSearch",
+      "WebFetch(domain:upload.wikimedia.org)",
+      "WebFetch(domain:www.svgrepo.com)",
+      "WebFetch(domain:brandfetch.com)",
+      "Bash(curl:*)",
+      "WebFetch(domain:seeklogo.com)",
+      "WebFetch(domain:brave1.gov.ua)",
+      "WebFetch(domain:savelife.in.ua)",
+      "mcp__playwright__browser_wait_for",
+      "mcp__playwright__browser_evaluate"
     ]
   }
 }
